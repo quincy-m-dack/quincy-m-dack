@@ -14,7 +14,6 @@ Find out about what I do, on the About-Me page.
 
 You can reach me, or send me job offers via my portfolio page! (On The Contact-Me Page)
 
-Visit my portfolio, [My GitHub Portfolio](https://somepogprogrammer.github.io/)
 
 
 # Frameworks & Programming Languages
