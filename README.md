@@ -2,14 +2,14 @@
 ### Self-Taught | Full-Stack Web Developer
 
 I Have 5+ Total Years of Programming Experience, 
-I currently am a Full-Stack Web-Developer using the Full-Stack JS framework, Next.JS,
-before I used to do Game Development, Game Desgin & Game UX/UI, and my first ever programming language was: **Lua**, which in my honest and totally unbiased opinion is far better than Python in many ways.
+I am currently a Full-Stack Web-Developer using the Full-Stack JS framework, Next.JS coupled with TypeScript.
+Prior, I was heavily involved in Game Development, Game Desgin & Game UX/UI, and my first ever programming language was: **Lua**, which in my honest and totally unbiased opinion is far better than Python in many ways.
 
 
 Work In Progress,
 ⚠️🚧🚧🚧🚧🚧⚠️
 
-# Portfolio
+# Portfolio (Currently re-developing)
 Find out about what I do, on the About-Me page.
 
 You can reach me, or send me job offers via my portfolio page! (On The Contact-Me Page)
@@ -29,18 +29,18 @@ TypeScript & D.T.S & TSX, JavaScript & JSX, NextJS, ReactJS, NodeJS, CSS & SCSS,
 
 **Another one of my passions is teaching Programming**
 
-Most notably: I started a Web Development club at my old school. (Where I taught JS, CSS, and HTML)
+Most notably: I started a Web Development club at my middle school. (Where I taught JS, CSS, and HTML)
 
 But I also teach programming to college students, kids, adults, anyone who's interested.
 
-I'm really good at explaining the process of programming. I've taught over a short period, a multitude of college graduates, and college students (even assisted them on their homework, assignments, and projects.) 
+I take pride in my ability to explain the process of programming. I've taught over a short period, students in from a variety of age ranges from a multitude of college graduates and college students to high school and middle schoolers. I've mentored and tutored aspiring and current programmers by assisting them anywhere from simple understanding of programming homework or assignments, to personal projects and game ideas.) 
 
-I love to help out others (especially on voice call), on online forums, and platforms.
+I love to help out others especially one-on-one, on online forums, and other platforms.
 
 
 # My Vision:
 
 
-Ultimately I want to start up my own Programming school (hopefully funded by Microsoft, and big tech investors. *Microsoft plz contact me 🥺*), and I hope to do this after I work a few years in the field. 
+Ultimately I want to start up my own Programming academy with a humanity-based focus after teaching or working in the field for a few years.
 
-I plan to go to college to eventually obtain my PhD in Computer Programming/Computer Science, for no other reason but it gives me creditibility. 😆 (Since I'm more than qualified to teach others, but obtaining a PhD will help when it comes to aquiring investors, and the hiring process, and along the way I can easily network whilst I'm attending school.)
+My plans are to pursue higher education, majoring in Computer Science, Business/Philosophy, and a minor in Spanish. I plan to eventually obtain a PhD in Computer Science, as a pathway to higher education teaching, allowing me to jumpstart my business ideas.
