@@ -46,3 +46,6 @@ Ultimately I want to start up my own Programming academy with a humanity-based f
 My plans are to pursue higher education, majoring in Computer Science, Business/Philosophy, and a minor in Spanish. I plan to eventually obtain a PhD in Computer Science, as a pathway to higher education teaching, allowing me to jumpstart my business ideas.
 
 [![LinkedIn](./Icons%20%26%20Utils/LinkedInLogo.png)](https://www.linkedin.com/in/quincy-dack)
+<a href="https://www.linkedin.com/in/quincy-dack" target="_blank" rel="noopener noreferrer">
+  <img src="./Icons%20%26%20Utils/LinkedInLogo.png" alt="LinkedIn" width="5%">
+</a>
